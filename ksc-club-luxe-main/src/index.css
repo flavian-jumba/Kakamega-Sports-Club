@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Luxury Sports Club Color Palette */
+    --background: 40 33% 96%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* Forest Green - Primary brand color */
+    --primary: 160 67% 13%;
+    --primary-foreground: 40 33% 96%;
+
+    /* Gold Accents - Secondary/Premium highlights */
+    --secondary: 43 50% 54%;
+    --secondary-foreground: 0 0% 10%;
+
+    /* Muted elegance */
+    --muted: 40 20% 92%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Gold accent alternative */
+    --accent: 43 50% 54%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 40 33% 96%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 92%;
+    --ring: 43 50% 54%;
+
+    --radius: 1rem;
+    
+    /* Custom luxury tokens */
+    --forest-green: 160 67% 13%;
+    --forest-green-light: 160 50% 25%;
+    --gold: 43 50% 54%;
+    --gold-light: 43 60% 70%;
+    --charcoal: 0 0% 10%;
+    --off-white: 40 33% 96%;
+    
+    /* Glassmorphism */
+    --glass-bg: 0 0% 100% / 0.8;
+    --glass-border: 0 0% 100% / 0.2;
+    
+    /* Premium shadows */
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.06);
+    --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.1);
+    --shadow-luxury: 0 20px 60px rgba(11, 61, 46, 0.15);
+    
+    /* Gold glow */
+    --gold-glow: 0 4px 20px rgba(200, 166, 77, 0.3);
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 40 33% 96%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 40 33% 96%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 40 33% 96%;
+
+    --primary: 160 50% 25%;
+    --primary-foreground: 40 33% 96%;
+
+    --secondary: 43 50% 54%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 43 50% 54%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 40 33% 96%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 43 50% 54%;
+    
+    --glass-bg: 0 0% 10% / 0.8;
+    --glass-border: 255 255 255 / 0.1;
+    
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 40 33% 96%;
+    --sidebar-primary: 160 50% 25%;
+    --sidebar-primary-foreground: 40 33% 96%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 40 33% 96%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 43 50% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  /* Luxury glass effect */
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-lg border border-white/20;
+  }
+  
+  /* Premium animations */
+  .luxury-hover {
+    @apply transition-all duration-500 ease-out hover:scale-[1.02] hover:shadow-2xl;
+  }
+  
+  .gold-glow {
+    box-shadow: 0 4px 20px rgba(200, 166, 77, 0.3);
+  }
+  
+  /* Smooth transitions */
+  .smooth-transition {
+    @apply transition-all duration-300 ease-in-out;
+  }
+}
